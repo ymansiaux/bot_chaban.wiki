@@ -16,7 +16,7 @@
 - Issue in validation: [issue 2](https://github.com/ThinkR-open/example-weekly/issues/2) - Not assigned
 
 
-🗒️ : In progress
+:spiral_notepad: In progress
 
 - Issue in progress: [issue 4](https://github.com/ThinkR-open/example-weekly/issues/4) - Not assigned
 - Issue in review: [issue 3](https://github.com/ThinkR-open/example-weekly/issues/3) - Not assigned
