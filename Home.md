@@ -4,7 +4,7 @@
 - Issue in Done column: [issue 16 (closed)](https://github.com/ThinkR-open/example-weekly/issues/16) - Not assigned
 
 
-:octagonal_sign: Blocked
+:stop_sign: Blocked
 
 - [dev] Checklist mise en place: [issue 11](https://github.com/ThinkR-open/example-weekly/issues/11) - Not assigned
 - Bienvenue sur le suivi de projet GitHub: [issue 10](https://github.com/ThinkR-open/example-weekly/issues/10) - Not assigned
@@ -16,7 +16,7 @@
 - Issue in validation: [issue 2](https://github.com/ThinkR-open/example-weekly/issues/2) - Not assigned
 
 
-:notepad_spiral: In progress
+🗒️ : In progress
 
 - Issue in progress: [issue 4](https://github.com/ThinkR-open/example-weekly/issues/4) - Not assigned
 - Issue in review: [issue 3](https://github.com/ThinkR-open/example-weekly/issues/3) - Not assigned
